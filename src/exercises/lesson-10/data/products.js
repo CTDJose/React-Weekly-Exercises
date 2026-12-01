@@ -1,3 +1,4 @@
+//product.js
 export const products = [
   {
     id: 'hat-001',
