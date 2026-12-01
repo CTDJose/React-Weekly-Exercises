@@ -1,11 +1,18 @@
+//Checkout.jsx
 import { useNavigate } from 'react-router-dom';
 
 export default function Checkout() {
-  const navigate = null;
+  const navigate = useNavigate();
 
-  function handleGoHome() {}
+  function handleGoHome(e) {
+    e.preventDefault();
+    navigate('/lessons/lesson-10/');
+  }
 
-  function handleBack() {}
+  function handleBack(e) {
+    e.preventDefault();
+    navigate(-1);
+  }
 
   return (
     <section>

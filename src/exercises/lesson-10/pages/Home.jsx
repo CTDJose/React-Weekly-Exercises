@@ -1,4 +1,5 @@
-import { Link } from 'react-router';
+//Home.jsx
+import { Link } from 'react-router-dom';
 
 export default function Home({ products }) {
   return (
@@ -35,9 +36,9 @@ export default function Home({ products }) {
                 borderRadius: 8,
               }}
             />
-
-            <h3 style={{ margin: '10px 0 4px' }}>{p.name}</h3>
-
+            <Link to={`/lessons/lesson-10/products/${p.id}`}>
+              <h3 style={{ margin: '10px 0 4px' }}>{p.name}</h3>
+            </Link>
             <p style={{ margin: 0 }}>
               <strong>${p.price.toFixed(2)}</strong>
             </p>
